@@ -1,8 +1,8 @@
-# Python FastAPI Todo Application
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="FastAPI todo. A small todo API with a tested path from commit to Docker image."/></p>
 
 A lightweight FastAPI-based Todo REST API with Docker support and automated CI/CD pipeline.
 
-## Features
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Features
 
 - Create, read, update, and delete todo items
 - FastAPI framework for high-performance API
@@ -11,7 +11,7 @@ A lightweight FastAPI-based Todo REST API with Docker support and automated CI/C
 - Automated API testing
 - Support for Unicode and Arabic text
 
-## Project Structure
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Project Structure
 
 ```
 python-app/
@@ -23,7 +23,7 @@ python-app/
     └── ci.yaml         # CI/CD pipeline
 ```
 
-## Installation
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Installation
 
 ### Local Setup
 
@@ -53,7 +53,7 @@ docker build -t python-app:latest .
 docker run -d -p 8000:8000 python-app:latest
 ```
 
-## API Endpoints
+## <img src="./.github/assets/icon-api.svg" width="30" align="top" alt=""/> API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -62,7 +62,7 @@ docker run -d -p 8000:8000 python-app:latest
 | PUT | `/todos/{id}` | Update todo |
 | DELETE | `/todos/{id}` | Delete todo |
 
-## Usage Examples
+## <img src="./.github/assets/icon-usage.svg" width="30" align="top" alt=""/> Usage Examples
 
 ### Get all todos
 ```bash
@@ -88,7 +88,7 @@ curl -X PUT http://localhost:8000/todos/1 \
 curl -X DELETE http://localhost:8000/todos/1
 ```
 
-## Testing
+## <img src="./.github/assets/icon-test.svg" width="30" align="top" alt=""/> Testing
 
 Run automated tests:
 
@@ -99,14 +99,14 @@ chmod +x test_todos.sh
 
 The test script validates all CRUD operations with example todos.
 
-## API Documentation
+## <img src="./.github/assets/icon-api.svg" width="30" align="top" alt=""/> API Documentation
 
 Access interactive documentation:
 
 - Swagger UI: http://localhost:8000/docs
 - ReDoc: http://localhost:8000/redoc
 
-## CI/CD Pipeline
+## <img src="./.github/assets/icon-cicd.svg" width="30" align="top" alt=""/> CI/CD Pipeline
 
 The GitHub Actions workflow:
 
@@ -117,7 +117,7 @@ Required secrets:
 - `DOCKER_USERNAME` - Docker Hub username
 - `DOCKER_PASSWORD` - Docker Hub token
 
-## Technologies
+## <img src="./.github/assets/icon-tech.svg" width="30" align="top" alt=""/> Technologies
 
 - **Framework**: FastAPI
 - **Server**: Uvicorn (4 workers)
@@ -125,7 +125,7 @@ Required secrets:
 - **Containerization**: Docker
 - **CI/CD**: GitHub Actions
 
-## Requirements
+## <img src="./.github/assets/icon-docs.svg" width="30" align="top" alt=""/> Requirements
 
 - Python 3.12+
 - FastAPI
@@ -133,13 +133,13 @@ Required secrets:
 
 See `requirements.txt` for dependencies.
 
-## Docker Image
+## <img src="./.github/assets/icon-docker.svg" width="30" align="top" alt=""/> Docker Image
 
 Built with multistage approach:
 - Stage 1: Build dependencies
 - Stage 2: Production image with non-root user
 
-## Troubleshooting
+## <img src="./.github/assets/icon-warning.svg" width="30" align="top" alt=""/> Troubleshooting
 
 **Port 8000 already in use**
 ```bash
@@ -159,6 +159,6 @@ sudo apt-get install curl jq  # Ubuntu/Debian
 brew install curl jq           # macOS
 ```
 
-## Author
+## <img src="./.github/assets/icon-people.svg" width="30" align="top" alt=""/> Author
 
 DevOps learning project demonstrating FastAPI, Docker, and CI/CD automation.
